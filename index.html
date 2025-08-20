@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman Gupta | Modern Portfolio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'mint': '#A2E4B8',
+            'peach': '#FFB7B2',
+            'sky': '#89CFF0',
+            'dusk': '#3A405A',
+            'lavender': '#D8B4FE',
+            'creme': '#F7F6F2'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="fixed w-full py-4 px-6 bg-creme/80 backdrop-blur-sm z-50 shadow-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="text-2xl font-bold gradient-text">AG</div>
+      <div class="hidden md:flex space-x-8 mobile-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="md:hidden text-dusk mobile-menu-button">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center pt-16" style="background: linear-gradient(135deg, #F7F6F2 0%, #E8F4F8 100%);">
+    <div class="max-w-7xl mx-auto px-6 py-24">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+            Hi, I'm <span class="gradient-text">Aman Gupta</span>
+          </h1>
+          <h2 class="text-xl md:text-2xl text-sky mb-8">BTech CSE Student | Aspiring Developer</h2>
+          <p class="text-lg mb-10 max-w-lg">
+            Crafting digital experiences through clean code and creative solutions. 
+            Currently shaping my skills in Lucknow, India.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#contact" class="px-8 py-3 bg-dusk text-creme rounded-full font-medium hover:bg-opacity-90 transition">
+              Get in touch
+            </a>
+            <a href="#work" class="px-8 py-3 border-2 border-dusk text-dusk rounded-full font-medium hover:bg-dusk hover:text-creme transition">
+              View work
+            </a>
+          </div>
+        </div>
+        <div class="flex justify-center">
+          <div class="relative w-64 h-64 md:w-80 md:h-80">
+            <div class="absolute inset-0 bg-gradient-to-br from-sky to-lavender rounded-full blur-md opacity-30 animate-pulse"></div>
+            <div class="relative w-full h-full rounded-full overflow-hidden border-4 border-white shadow-xl">
+              <img src="https://placehold.co/400x400" alt="Portrait of Aman Gupta" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16 gradient-text">About Me</h2>
+      <div class="grid md:grid-cols-5 gap-8">
+        <div class="md:col-span-3">
+          <div class="glass-card p-8 rounded-3xl shadow-sm hover-grow">
+            <h3 class="text-2xl font-bold mb-4 gradient-text">My Journey</h3>
+            <p class="mb-4">
+              I'm pursuing my BTech in Computer Science Engineering at Dr. A. P. J. Abdul Kalam Technical 
+              University, where I've developed strong foundations in programming and problem-solving.
+            </p>
+            <p class="mb-4">
+              My passion lies at the intersection of technology and creativity—whether that's building web 
+              applications, exploring AI, or solving complex coding challenges.
+            </p>
+            <p>
+              With leadership experience and project management skills, I'm preparing for impactful roles 
+              where I can contribute to meaningful technological innovations.
+            </p>
+          </div>
+        </div>
+        <div class="md:col-span-2">
+          <div class="bg-peach p-8 rounded-3xl text-dusk hover-grow">
+            <h3 class="text-2xl font-bold mb-4">Education</h3>
+            <div class="mb-6">
+              <h4 class="text-lg font-semibold">BTech in Computer Science</h4>
+              <p class="text-sm opacity-80 mb-1">AKTU University, Lucknow</p>
+              <p class="text-xs opacity-60">2022-Present | 77.94%</p>
+            </div>
+            <div>
+              <h4 class="text-lg font-semibold">Class 12th</h4>
+              <p class="text-sm opacity-80 mb-1">Vidyarthi Inter College</p>
+              <p class="text-xs opacity-60">2020-2022 | 74.5%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-dusk text-creme">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16 gradient-text">My Skills</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-2xl font-semibold mb-6">Tech Stack</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">Python</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">Java</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">JavaScript</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">C++</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">DSA</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">SQL</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">HTML/CSS</span>
+            <span class="skill-pill px-4 py-2 bg-dusk/50 border border-creme/20 rounded-full transition">React</span>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold mb-6">Core Strengths</h3>
+          <!-- Progress bars -->
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-1"><span>Problem Solving</span><span>90%</span></div>
+              <div class="w-full bg-creme/20 h-2 rounded-full"><div class="bg-mint h-2 rounded-full" style="width: 90%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>Communication</span><span>85%</span></div>
+              <div class="w-full bg-creme/20 h-2 rounded-full"><div class="bg-sky h-2 rounded-full" style="width: 85%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>Teamwork</span><span>88%</span></div>
+              <div class="w-full bg-creme/20 h-2 rounded-full"><div class="bg-lavender h-2 rounded-full" style="width: 88%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>Creativity</span><span>83%</span></div>
+              <div class="w-full bg-creme/20 h-2 rounded-full"><div class="bg-peach h-2 rounded-full" style="width: 83%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Featured Work</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass-card rounded-3xl overflow-hidden hover-grow transition">
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://placehold.co/800x500" alt="Education Platform" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dusk/70 via-transparent to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">Education Platform</h3>
+            <p class="text-dusk/80 mb-4">Comprehensive learning management system designed to enhance educational resources access.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">HTML</span>
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">CSS</span>
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">JavaScript</span>
+            </div>
+            <a href="#" class="text-sky font-medium">View case study →</a>
+          </div>
+        </div>
+        <div class="glass-card rounded-3xl overflow-hidden hover-grow transition">
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://placehold.co/800x500" alt="E-Commerce Store" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dusk/70 via-transparent to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2">E-Commerce Store</h3>
+            <p class="text-dusk/80 mb-4">Online retail platform with integrated payment processing and inventory management.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">React</span>
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">Node.js</span>
+              <span class="px-3 py-1 bg-creme text-dusk rounded-full text-xs">MongoDB</span>
+            </div>
+            <a href="#" class="text-sky font-medium">View case study →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gradient-to-br from-sky to-lavender text-creme">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Let's Connect</h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-semibold mb-6">Contact Details</h3>
+          <div class="space-y-6">
+            <div class="flex items-start"><div class="text-2xl mr-4"><i class="fas fa-envelope"></i></div><div><h4 class="font-medium">Email</h4><p>amangupt8547@gmail.com</p></div></div>
+            <div class="flex items-start"><div class="text-2xl mr-4"><i class="fas fa-phone-alt"></i></div><div><h4 class="font-medium">Phone</h4><p>+91 7905657744</p></div></div>
+            <div class="flex items-start"><div class="text-2xl mr-4"><i class="fas fa-map-marker-alt"></i></div><div><h4 class="font-medium">Location</h4><p>Lucknow, Uttar Pradesh, India</p></div></div>
+          </div>
+          <div class="mt-10">
+            <h4 class="text-xl font-semibold mb-4">Find me elsewhere</h4>
+            <div class="flex space-x-4">
+              <a href="#" class="w-12 h-12 rounded-full bg-creme/20 flex items-center justify-center hover:bg-creme/40 transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+              <a href="#" class="w-12 h-12 rounded-full bg-creme/20 flex items-center justify-center hover:bg-creme/40 transition"><i class="fab fa-github text-xl"></i></a>
+              <a href="#" class="w-12 h-12 rounded-full bg-creme/20 flex items-center justify-center hover:bg-creme/40 transition"><i class="fab fa-twitter text-xl"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <form class="glass-card p-8 rounded-2xl">
+            <div class="mb-4"><label class="block mb-2">Name</label><input type="text" class="w-full px-4 py-2 rounded-lg bg-creme/20 border border-creme/30 focus:outline-none focus:ring-2 focus:ring-creme placeholder-creme/70"></div>
+            <div class="mb-4"><label class="block mb-2">Email</label><input type="email" class="w-full px-4 py-2 rounded-lg bg-creme/20 border border-creme/30 focus:outline-none focus:ring-2 focus:ring-creme placeholder-creme/70"></div>
+            <div class="mb-4"><label class="block mb-2">Message</label><textarea rows="4" class="w-full px-4 py-2 rounded-lg bg-creme/20 border border-creme/30 focus:outline-none focus:ring-2 focus:ring-creme placeholder-creme/70"></textarea></div>
+            <button type="submit" class="w-full py-3 bg-dusk rounded-lg font-medium hover:bg-opacity-90 transition">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-dusk text-creme">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p>© 2024 Aman Gupta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-sky rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
